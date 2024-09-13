@@ -1,166 +1,115 @@
-****Foxy Video Scraping: Real-Time Web Scraping, OCR, Data Labeling &
-Modeling, with Export to Databases and Spreadsheets****.****
 
-**Foxy is compatible with Linux, Windows, and macOS.**  
-Tested on:
 
-- **Linux (Ubuntu 24.04 LTS)**
-- **Windows 11 Professional**
+# **Foxy Video Scraping: Real-Time Web Scraping, OCR, Data Labeling & Modeling with Export to Databases and Spreadsheets**
 
-**Requirements:**
+**Foxy** is a versatile tool compatible with **Linux**, **Windows**, and **macOS**. It allows real-time web scraping, OCR (Optical Character Recognition), data labeling, and modeling, with export capabilities to databases and spreadsheets.
 
-- Docker (Ensure that Docker Engine is running).  
-  Foxy runs inside Docker containers, ensuring that your main operating
-  system remains untouched and your data and other applications stay
-  secure.  
-  For more information, visit:  
-  [Docke](https://www.docker.com/)r
+### **Tested on:**
 
-**Requirements.**
+- **Linux:** Ubuntu 24.04 LTS
+- **Windows:** Windows 11 Professional
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Windows.</strong> <a
-href="https://docs.docker.com/desktop/install/windows-install/">Docker
-Windows</a></p>
-<p><strong><strong>Install Docker Desktop</strong></strong></p>
-<ul>
-<li><strong>Download:</strong> Go to the Docker Desktop website and
-download the installer for Windows.</li>
-<li><strong>Install:</strong> Run the installer and follow the
-instructions. This will install Docker Desktop and enable Hyper-V and
-WSL 2 if they are not already enabled.</li>
-</ul>
-<ul>
-<li><strong>Enable Hyper-V and WSL 2</strong></li>
-</ul>
-<ul>
-<li><p><strong>Hyper-V:</strong></p>
-<ul>
-<li>Open Control Panel and go to Programs &gt; Turn Windows features on
-or off.</li>
-<li>Check the boxes for Hyper-V and Virtual Machine Platform.</li>
-<li>Click OK and restart your computer.</li>
-</ul></li>
-<li><p><strong>WSL 2:</strong></p>
-<ul>
-<li>Open PowerShell as an administrator.</li>
-<li>Run <em>wsl --install</em> to install WSL and set version 2 as the
-default.</li>
-<li>Restart your computer if necessary.</li>
-</ul></li>
-</ul>
-<ul>
-<li><strong>Configure Docker Desktop to Use WSL 2</strong></li>
-</ul>
-<ul>
-<li>Open Docker Desktop.</li>
-<li>Go to Settings &gt; General and make sure the option "Use the WSL 2
-based engine" is enabled.</li>
-<li>Under Resources &gt; WSL Integration, ensure that integration with
-your Linux distributions is enabled.</li>
-</ul>
-<ul>
-<li><strong>Verify the Installation</strong></li>
-</ul>
-<ul>
-<li>Open a terminal (cmd, PowerShell, or WSL).</li>
-<li>Run <em>docker --version</em> to check that Docker is installed
-correctly.</li>
-<li>Run <em>docker run hello-world</em> to test that Docker can run
-containers. You should see a welcome message.</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p>Mac</p>
-<p><a href="https://docs.docker.com/desktop/install/mac-install/">Docker
-Mac Os</a></p>
-<p><strong>Download Docker Desktop for Mac:</strong></p>
-<ul>
-<li>Go to Docker Desktop for Mac and download the installer.</li>
-</ul>
-<ul>
-<li><strong>Install Docker Desktop:</strong></li>
-</ul>
-<ul>
-<li>Open the downloaded <em>.dmg</em> file and drag the Docker icon to
-the Applications folder.</li>
-</ul>
-<ul>
-<li><strong>Open Docker Desktop:</strong></li>
-</ul>
-<ul>
-<li>Go to the Applications folder and double-click Docker to start
-it.</li>
-</ul>
-<ul>
-<li><strong>Verify installation:</strong></li>
-</ul>
-<ul>
-<li><p>Open a terminal and run:</p>
-<p>docker --version</p></li>
-<li>docker run hello-world</li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+## Installation:
+    1. Download from this link and unzip the Foxy.zip file.
+    2. These are the system folders.
+[Foxy Apps Download](https://github.com/FoxySoftware/Foxy/releases/tag/beta_b)
 
-|                                                                            |
-|----------------------------------------------------------------------------|
-| **Linux** [ Docker Linux ](https://docs.docker.com/desktop/install/linux/) |
+![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/file_foxy_win_linux_mac.png)
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>VLC media player</strong> </p>
-<p><a
-href="https://www.videolan.org/">https://www.videolan.org/</a></p></td>
-</tr>
-</tbody>
-</table>
 
-<table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Windows: Paint</strong> .</p>
-<p><strong>Linux:</strong> <strong>Pinta</strong> .</p>
-<p><strong>Mac</strong> <strong>Paintbrush.</strong></p></td>
-</tr>
-</tbody>
-</table>
+### In Windows:
+Files starting with w correspond to PowerShell commands for Windows.
+Run w-foxy-install.ps1 using Windows PowerShell.
 
-**Installation:**
+### In Linux/macOS:
+Use foxy-install.sh. Make sure to set executable permissions for the script before running it.
 
-1.  Download from this link and unzip the *Foxy.zip* file.
-2.  These are the system folders. Files starting with *w* correspond to
-    PowerShell commands for Windows.
+![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/execute_as_program.png)
 
-[**Foxy
-Apps**](https://github.com/FoxySoftware/Foxy/releases/tag/beta_b)
 
-![](Pictures/1000000100000280000002B254856AEC.png){width="3.9744in"
-height="4.2846in"}
+### Execute the Install Script.
+![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/install_linux.png)
 
-**In Windows:**  
-Run *w-foxy-install.ps1* using Windows PowerShell.
+---
 
-**In Linux/macOS:**  
-Use *foxy-install.sh*. Make sure to set executable permissions for the
-script before running it.
+### **Requirements**
 
-![](Pictures/100000010000020D000002953BE07098.png){width="3.9165in"
-height="4.9311in"}
+Foxy runs inside Docker containers, ensuring that your main operating system remains untouched while keeping your data and other applications secure.
 
-![](Pictures/100000010000049300000229FBA123BA.png){width="5.472in"
-height="2.5839in"}Execute the Install Script.
+- **Docker:** Ensure that Docker Engine is running.  
+  For more information, visit the [Docker Website](https://www.docker.com/).
 
-![](Pictures/10000001000000A8000000A88C08146E.png){width="1.75in"
-height="1.75in"}![](Pictures/10000001000000A8000000A810B27BBB.png){width="1.75in"
-height="1.75in"}![](Pictures/10000001000000A8000000A890BB7384.png){width="1.75in"
-height="1.75in"}
+---
+
+### **Installation Guides**
+
+#### **Windows**
+
+To install Docker on Windows, follow these steps:
+
+1. **Download Docker Desktop:**
+   - Visit the [Docker Desktop for Windows](https://docs.docker.com/desktop/install/windows-install/) page and download the installer.
+   
+2. **Install Docker Desktop:**
+   - Run the installer and follow the instructions. This will enable **Hyper-V** and **WSL 2** (Windows Subsystem for Linux) if they are not already enabled.
+   
+3. **Enable Hyper-V and WSL 2:**
+   - Open **Control Panel** → **Programs** → **Turn Windows features on or off**.
+   - Check the boxes for **Hyper-V** and **Virtual Machine Platform**.
+   - Restart your computer.
+
+4. **Install WSL 2:**
+   - Open **PowerShell** as an administrator.
+   - Run `wsl --install` to install WSL and set version 2 as the default.
+   - Restart your computer if necessary.
+
+5. **Configure Docker Desktop to Use WSL 2:**
+   - Open **Docker Desktop**.
+   - Go to **Settings** → **General** and ensure "Use the WSL 2 based engine" is enabled.
+   - Under **Resources** → **WSL Integration**, enable integration with your Linux distributions.
+
+6. **Verify the Installation:**
+   - Open a terminal (cmd, PowerShell, or WSL).
+   - Run `docker --version` to confirm Docker is installed correctly.
+   - Run `docker run hello-world` to test Docker. You should see a welcome message.
+
+---
+
+#### **Mac OS**
+
+To install Docker on macOS, follow these steps:
+
+1. **Download Docker Desktop for Mac:**
+   - Visit [Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/) and download the installer.
+
+2. **Install Docker Desktop:**
+   - Open the downloaded `.dmg` file and drag the Docker icon to the **Applications** folder.
+
+3. **Open Docker Desktop:**
+   - Go to the **Applications** folder and double-click Docker to start it.
+
+4. **Verify Installation:**
+   - Open a terminal and run `docker --version`.
+   - Run `docker run hello-world` to verify the installation.
+
+---
+
+#### **Linux**
+
+To install Docker on Linux, refer to the [Docker Linux Install Guide](https://docs.docker.com/desktop/install/linux/).
+
+---
+
+### **Additional Software Requirements**
+
+- **VLC Media Player:**  
+  Required for video processing. Download it from [VLC Official Site](https://www.videolan.org/).
+
+- **Image Editors:**
+  - **Windows:** Paint
+  - **Linux:** Pinta
+  - **macOS:** Paintbrush
+
+---
+
