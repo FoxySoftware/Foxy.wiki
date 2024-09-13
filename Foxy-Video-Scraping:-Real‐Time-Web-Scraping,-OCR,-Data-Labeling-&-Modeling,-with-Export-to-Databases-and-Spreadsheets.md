@@ -1,8 +1,11 @@
+![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/foxy_title.png)
+
 
 Foxy is a cross-platform software available in English, Spanish, and Portuguese, designed for real-time web scraping and video file scraping using Optical Character Recognition (OCR).
-Modules Overview
 
-1. Collector Module
+##  Modules Overview
+
+### 1. Collector Module
 
 The "Collector" module is responsible for capturing screenshots or snapshots. You can configure specific images to trigger various stages of the capture session:
 
@@ -14,11 +17,11 @@ Additionally, you can set up a detection area to monitor for changes. The system
 
 The module features a user-friendly console interface that guides users through all processes. It also supports the creation of multiple "Screen Sessions" within the same project, facilitating the organization of captures into different groups or folders. All captures are managed in a messaging queue with metadata, including timestamp, session code, and additional data, to streamline processing in the next module.
 
-2. Processor Module
+### 2. Processor Module
 
 The "Processor" module enables you to select projects and screen sessions created in the "Collector" module. Within this module, you need to define and label specific areas or sectors of the captured images. This labeling is crucial for the OCR and data modeling processes.
 
-Key features include:
+### Key features include:
 
     Area Labeling: Assign names and groups to text areas for extraction.
     Pre-Extraction Testing: Perform tests to preview results and adjust parameters such as thresholds and data types (string, decimal, or integer).
@@ -26,7 +29,7 @@ Key features include:
 
 Processed data is uploaded to a RabbitMQ messaging queue, similar to the collection process. The software supports exporting data to either a new or existing project database or a spreadsheet.
 
-Data Export and Organization
+### Data Export and Organization
 
 The database and spreadsheet structures are dynamically defined based on the labeled areas:
 
