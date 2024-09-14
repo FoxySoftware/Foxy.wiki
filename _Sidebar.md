@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/icon_collector.png)![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/icon_processor.png)![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/icon_stop.png)
+![](https://raw.githubusercontent.com/FoxySoftware/Foxy/master/foxy-system/icons/foxy_icon_collector.png)![](https://raw.githubusercontent.com/FoxySoftware/Foxy/master/foxy-system/icons/foxy_icon_processor.png)
