@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/icon_collector.png)![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/icon_processor.png)![](https://github.com/FoxySoftware/FoxySoftware.github.io/blob/main/resource/icon_stop.png)
