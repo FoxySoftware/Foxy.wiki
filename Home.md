@@ -1,1 +1,1 @@
-Welcome to the Foxy wiki!
+![](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/FOXY.webp)
