@@ -196,19 +196,6 @@ completamente con *Ctrl + C*.
 │                                             ││                                             │
 │                                             ││                                             │
 ╰─────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
-╭──────────────────────────────────── SCREEN SESSION 📸  ────────────────────────────────────╮
-│                                                                                            │
-│   Session name              0_acc_14-09-2024_ift4_starship_web                             │
-│   Current task              Main process: processing snapshot n° ➔ 6002                    │
-│   Total captures files      585                                                            │
-│   Elapse process percent %                                                                 │
-│   Elapse process time       00:08:47                                                       │
-│   Fps process               11.38                                                          │
-│   Total sub session         1                                                              │
-│   Updated at                UTC 03:56:32                                                   │
-│   Folder                    Open Folder 📁                                                 │
-│                                                                                            │
-╰────────────────────────────────────────────────────────────────────────────────────────────╯
 
 ```
 
@@ -255,7 +242,7 @@ parámetro define qué tan similar debe ser la imagen para considerarse
 como la imagen de inicio de sesión, con un valor predeterminado de
 **90%**.
 
-###  5:  MENU - START IMAGE SESSION INDICATOR 🖼️  ✔️
+**5:  MENU - START IMAGE SESSION INDICATOR 🖼️  ✔️**
 ```
 _______________________________________________________________________________________
 
@@ -290,8 +277,8 @@ ________________________________________________________________________________
 Además, la resolución de la imagen debe ser igual o
 inferior a la resolución del proyecto.
 
-<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_session_red.png" width="50%" />
-<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_panel_green.png" width="50%" />
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_session_red.png" width="40%" />
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_panel_green.png" width="47%" />
 
 
 Haciendo Ctrl + Click en los enlaces podemos abrir la
@@ -303,8 +290,8 @@ La imagen de fin de sesión es opcional. Sirve para indicar el cierre de
 una sesión de capturas y realizar una captura de pantalla en el momento
 de detención.
 
-![](Pictures/100000010000041E000000174B958E7E.png){width="6.6929in"
-height="0.1457in"}
+**6:  MENU - END IMAGE SESSION INDICATOR 🖼️  ✔️**
+
 
 Cuando se cierra una sesión, el programa tomará una nueva captura solo
 si detecta nuevamente la imagen de inicio de sesión, repitiendo el
@@ -312,10 +299,11 @@ proceso de forma sucesiva hasta que el usuario decida terminarlo.
 
 **Panel de Imagen Indicadora de **Fin** de Sesión:**
 
-![](Pictures/10000001000001E400000137DC093E11.png){width="2.9008in"
-height="1.8638in"}
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/end_image_session_green.png" width="40%" />
 
-**Imágenes Indicadoras de Captura:  
+
+**Imágenes Indicadoras de Captura:**
+
 **Tanto la imagen utilizada para indicar el inicio como la del fin de
 una sesión sirven para marcar una captura. Sin embargo, si entre el
 inicio y el fin de la sesión deseamos tomar capturas adicionales, es
@@ -324,11 +312,11 @@ la toma de estas capturas durante la sesión. Incluso, esta imagen podría
 ser la misma que usamos para iniciar la sesión, dependiendo de lo que se
 quiera lograr.****
 
-![](Pictures/100000010000041E00000018CDC17B41.png){width="6.6929in"
-height="0.152in"}
+**7:  MENU - IMAGES OF CAPTURE INDICATORS 🖼️  ✔️**
 
-![](Pictures/100000010000021500000123CF76D6D2.png){width="3.8181in"
-height="2.0846in"}
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/images_capture_indicators_with_one.png" width="40%" />
+
+
 
 ****Área de Imágenes Indicadoras****:  
 Usando cualquier snapshot del video generado por ****Foxy Collector****,
@@ -338,59 +326,80 @@ imágenes. Esta área puede abarcar toda la pantalla, pero para mejorar el
 rendimiento del proceso de captura, es recomendable ajustarla a una
 sección específica.****
 
-![](Pictures/100000010000041E0000001741E09B9B.png){width="6.6929in"
-height="0.1457in"}****
+**8:  MENU - AREA OF INDICATORS IMAGES 🔲  ✔️**
 
 El color por defecto para dibujar este cuadrado/rectángulo es **RGB (34,
 177, 76)**. Puedes copiar el color de la imagen ubicada en la carpeta
 indicada por el panel.
 
-![](Pictures/100000010000041E00000017ED9A4938.png){width="6.6929in"
-height="0.1457in"}
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/area_of_indicators_images_red.png" width="40%" />
+
+**La resolución mínima** está determinada por la resolución más grande
+de las imágenes indicadoras.
+
+**10: MENU - COLOR OF AREAS 🟢  ✔️**
 
 Si necesitas cambiar el color, simplemente reemplaza el color de la
 imagen por otro. Esto puede ser útil si la página web o el video utiliza
 el mismo color en sus interfaces.
 
-**La resolución mínima** está determinada por la resolución más grande
-de las imágenes indicadoras.
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/color_of_areas.png" width="40%" />
 
-![](Pictures/10000001000001EA000001407F3C561C.png){width="2.9992in"
-height="1.9583in"}![](Pictures/10000001000001EA00000123C5029E92.png){width="3.2937in"
-height="1.9563in"}
 
-****Área de Comparación****:  
-Esta área no es requerida para iniciar el proceso de capturas, pero
+****Área de Comparación****: 
+ 
+**Esta área no es requerida para iniciar el proceso de capturas, pero
 puede ser muy útil si deseamos realizar capturas cuando se detecten
 cambios en una sección específica o en toda la pantalla. Al igual que
 con el área de imágenes indicadoras, dibuja un rectángulo/cuadro en el
 área donde deseas observar cambios. El sistema tomará un screenshot de
 toda la pantalla cuando se detecte un cambio en esa área.****
 
-![](Pictures/100000010000041E000000167C7CFA0F.png){width="6.6929in"
-height="0.1398in"}****
+**9:  MENU - AREA OF COMPARISON 🔲   ✔️**
+
 
 El valor del parámetro **\"Threshold Difference\"** es ajustable en el
 **Menú **9****. El valor predeterminado es **5%**, lo que indica que se
 tomará una captura de pantalla si el cambio detectado entre la imagen
 actual y la del fotograma anterior es igual o mayor al 5%.
 
-![](Pictures/1000000100000215000001231E268665.png){width="3.6283in"
-height="1.9811in"}
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/comparison_area_emty_default_no_required.png" width="40%" />
+
+
 
 Start Capture Process:
 
 Podemos definir una duración en minutos y segundos, o establecer una
 duración indefinida ingresando 0.
 
-![](Pictures/1000000100000417000000170CC3ECC8.png){width="6.6929in"
-height="0.1465in"}![](Pictures/100000010000047A000000A8635828D7.png){width="6.6929in"
-height="0.9807in"}
+```
+ ❯ 12: START CAPTURE PROCESS 📸
+
+Set the desired capture process duration in minutes and seconds.
+For example, 5.30 means 5 minutes and 30 seconds, or enter 0 for an indefinite 
+value.
+
+[?] Enter a value to set the duration of the capture process.: 
+
+```
 
 Panel of Capture Process (SCREEN SESSION)
 
-![](Pictures/10000001000003EF0000016F8510F1EE.png){width="6.6929in"
-height="2.439in"}
+```
+╭────────────────────────────── SCREEN SESSION 📸  ──────────────────────────────╮
+│                                                                                │
+│   Session name              0_acc_14-09-2024_ift4_starship_web                 │
+│   Current task              Main process: processing snapshot n° ➔ 6002        │
+│   Total captures files      585                                                │
+│   Elapse process percent %                                                     │
+│   Elapse process time       00:08:47                                           │
+│   Fps process               11.38                                              │
+│   Total  sessions           1                                                  │
+│   Updated at                UTC 03:56:32                                       │
+│   Folder                    Open Folder 📁                                     │
+│                                                                                │
+╰────────────────────────────────────────────────────────────────────────────────╯
+```
 
 **Session Name:** Nombre de la sesión actual.
 
