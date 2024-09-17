@@ -71,15 +71,15 @@ configuración.
 ```
 _______________________________________________________________________________________
 
-1: Selection of Virtual Screen Resolution
-A lower resolution increases FPS in all image detection and capture processes but 
-reduces the accuracy of optical character recognition. A 4K resolution (3840x2160) is recommended for most 
-requirements.
+1: Selection of Virtual Screen Resolution:
+   A lower resolution increases FPS in all image detection and capture processes but 
+   reduces the accuracy of optical character recognition. A 4K resolution (3840x2160) 
+   is recommended for most requirements.
 
-2: Preparing the Screen Recording
-We will record the screen of the selected website. Adjust the recording duration as needed to 
-capture the initial images of interest on the website. Make sure the recording time is 
-sufficient to capture all relevant information.
+2: Preparing the Screen Recording:
+   We will record the screen of the selected website. Adjust the recording duration as needed
+   to capture the initial images of interest on the website. Make sure the recording time is 
+   sufficient to capture all relevant information.
 
 [?] Select the virtual screen resolution to be used throughout the project.: 
  ❯ FOUR K: 3840 x 2160
@@ -91,16 +91,24 @@ sufficient to capture all relevant information.
    ⊠ Close.
 ```
 ****Mode VIDEO FILE:****
+```
+_______________________________________________________________________________________
 
-![](Pictures/100000010000049E00000138B076528F.png){width="6.6929in"
-height="1.7665in"}****Nota:****En este caso, la resolución está
+╭─ 1: Video Source ──────────────────────────────────────────────────────────────────────────╮
+│ You must save the video at: Open Folder 📁  so that the program can detect and take        │
+│ snapshots                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+[?] To continue select an option.: 
+ ❯ ➔ Continue
+   ⏎ Return
+   ⊠ Cancel
+
+```
+En este caso, la resolución está
 determinada por la resolución del archivo de video. No es necesario
 generar un video nuevo para obtener las imágenes necesarias para la
-configuración, ya que se pueden usar snapshots del mismo video.****
+configuración, ya que se pueden usar snapshots del mismo video.
 
-****
-
-****
 
 **Sesión de Pantalla:**
 
@@ -111,8 +119,9 @@ configuraciones de captura.
 
 Menù Nueva Session de Pantalla:
 
-![](Pictures/100000010000041700000016492576E6.png){width="6.6929in"
-height="0.1402in"}
+**11: NEW SCREEN SESSION 🗂️  ✔️**
+***
+
 
 **Sesión de Capturas:**
 
@@ -130,15 +139,97 @@ la captura y se genera una ID de sesión única.
 El proceso puede pausarse utilizando *Ctrl + Z* o detenerse
 completamente con *Ctrl + C*.
 
-****Panel de control de Projecto: .****
+****Panel de control de Projecto: IFT4 STARSHIP EXAMPLE .****
 
-![](Pictures/10000001000004160000041595915905.png){width="3.6146in"
-height="3.611in"}
+```
+╭──────────── PROJECT OVERVIEW 🗃️  ───────────╮╭──────── VIDEO SCREEN RECORDING 📹  ─────────╮
+│                                             ││                                             │
+│   Language           EN                     ││   Required          False                   │
+│   Name               IFT4_STARSHIP          ││   File name         0_acc_14-09-2024_ift…   │
+│   Mode               WEB                    ││   Duration seconds  46.70                   │
+│   Url                https://www.youtube…   ││   Resolution        (3840x2160)             │
+│   Screen id          0_acc_14-09-2024_if…   ││   Fps               7.43                    │
+│   Screen resolution  FOUR_K                 ││   Error message                             │
+│   Process fps        7.43                   ││   Video             Open Video 🎬           │
+│   Folder             Open Folder 📁         ││   Folder            Open Folder 📁          │
+│                                             ││                                             │
+│                                             ││                                             │
+╰─────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+╭───── START IMAGE SESSION INDICATOR 🖼️  ─────╮╭────── END IMAGE SESSION INDICATOR 🖼️ ───────╮
+│                                             ││                                             │
+│   Required            False                 ││   Required                False             │
+│   File name           start image           ││   File name                                 │
+│                       captures              ││   Resolution                                │
+│   Resolution          (303, 301)            ││   Threshold similarity %  90.0              │
+│   Threshold           90.0                  ││   Image                                     │
+│   similarity %                              ││   Folder                  Open Folder 📁    │
+│   Error message                             ││                                             │
+│   Image               Open Image 🏞️         ││                                             │
+│   Folder              Open Folder 📁        ││                                             │
+│                                             ││                                             │
+│                                             ││                                             │
+╰─────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+╭────── IMAGES OF CAPTURE INDICATORS 🖼️  ─────╮╭─────── AREA OF INDICATORS IMAGES 🔲  ───────╮
+│                                             ││                                             │
+│   Required                False             ││   Required             False                │
+│   List triggers           []                ││   File name            area start session   │
+│   Threshold similarity %  90.0              ││   Resolution file      (3840, 2160)         │
+│   Folder                  Open Folder 📁    ││   Resolution area      456, 385             │
+│                                             ││   Minimum resolution   303, 301             │
+│                                             ││   area                                      │
+│                                             ││   Error message                             │
+│                                             ││   Image                Open Image 🏞️        │
+│                                             ││   Folder               Open Folder 📁       │
+│                                             ││                                             │
+╰─────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+╭────────── AREA OF COMPARISON 🔲  ───────────╮╭──────────── COLOR OF AREAS 🟢  ─────────────╮
+│                                             ││                                             │
+│   Required                False             ││   Required       False                      │
+│   File name                                 ││   File name      area_color.png             │
+│   Resolution file         (3840, 2160)      ││   Hsv color      (138, 81, 69)              │
+│   Resolution area         63, 82            ││   Rgb color      (34, 177, 76)              │
+│   Error message                             ││   Hex color      #22B14C                    │
+│   Threshold difference %  5.0               ││   Error message                             │
+│   Image                   Open Image 🏞️     ││   Image          Open Image 🏞️              │
+│   Folder                  Open Folder 📁    ││   Folder         Open Folder 📁             │
+│                                             ││                                             │
+│                                             ││                                             │
+│                                             ││                                             │
+╰─────────────────────────────────────────────╯╰─────────────────────────────────────────────╯
+╭──────────────────────────────────── SCREEN SESSION 📸  ────────────────────────────────────╮
+│                                                                                            │
+│   Session name              0_acc_14-09-2024_ift4_starship_web                             │
+│   Current task              Main process: processing snapshot n° ➔ 6002                    │
+│   Total captures files      585                                                            │
+│   Elapse process percent %                                                                 │
+│   Elapse process time       00:08:47                                                       │
+│   Fps process               11.38                                                          │
+│   Total sub session         1                                                              │
+│   Updated at                UTC 03:56:32                                                   │
+│   Folder                    Open Folder 📁                                                 │
+│                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+
+```
 
 ****Menu principal del modulo "Collector"****
+```
+[?] : 
+ ❯ 1:  SELECT AN AUTOMATIC OPTION 🕹️
+   2:  RELOAD SETTINGS 🔄
+   3:  START MENU 🏁
+   4:  MENU - VIDEO SCREEN RECORDING 📹  ✔️
+   5:  MENU - START IMAGE SESSION INDICATOR 🖼️  ✔️
+   6:  MENU - END IMAGE SESSION INDICATOR 🖼️  ✔️
+   7:  MENU - IMAGES OF CAPTURE INDICATORS 🖼️  ✔️
+   8:  MENU - AREA OF INDICATORS IMAGES 🔲  ✔️
+   9:  MENU - AREA OF COMPARISON 🔲   ✔️
+   10: MENU - COLOR OF AREAS 🟢  ✔️
+   11: NEW SCREEN SESSION 🗂️  ✔️
+   12: START CAPTURE PROCESS 📸
 
-![](Pictures/10000001000003E300000124C5F3A49D.png){width="6.6929in"
-height="1.9638in"}**Nota: Si una configuración necesaria no está
+```
+**Nota: Si una configuración necesaria no está
 presente, los menús N°10 y N°11 no estarán disponibles.**
 
 **Imagen de inicio de sesión:  
@@ -150,8 +241,8 @@ recortamos la sección que deseamos utilizar. La forma de la imagen puede
 ser cualquiera, aunque lo más sencillo es recortar un cuadrado o
 rectángulo. El programa nos indicará dónde guardar esta imagen.****
 
-![](Pictures/10000001000002AB0000022D7CFC1AEC.png){width="4.889in"
-height="3.9866in"}****
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/vlc_snapshot.png" width="50%" />
+
 
 ****
 
@@ -164,13 +255,46 @@ parámetro define qué tan similar debe ser la imagen para considerarse
 como la imagen de inicio de sesión, con un valor predeterminado de
 **90%**.
 
-![](Pictures/100000010000041C00000019860A9AC9.png){width="6.6929in"
-height="0.1591in"}Además, la resolución de la imagen debe ser igual o
+###  5:  MENU - START IMAGE SESSION INDICATOR 🖼️  ✔️
+```
+_______________________________________________________________________________________
+
+╭─ 1: Start Image Session Indicator Preparation ─────────────────────────────────────────────╮
+│ We will use this video to obtain the necessary snapshots to configure the system. To       │
+│ extract these snapshots, we recommend using VLC Media Player Open Video 🎬                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ 2: Image Selection ───────────────────────────────────────────────────────────────────────╮
+│ Play the video in VLC Media Player and pause at the exact moment where you want to capture │
+│ the image that will mark the start of the process and session. This image is crucial as it │
+│ will trigger the beginning of the automated capture.                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ 3: Image Cropping ────────────────────────────────────────────────────────────────────────╮
+│ Once you've captured the image, you may need to crop it to include only the specific       │
+│ portion that is representative and unique. On Windows, you can use Paint to perform this   │
+│ cropping. If you're on Mac OS or Linux, use any available image editor that offers similar │
+│ functions.                                                                                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ 4: Saving the Image ──────────────────────────────────────────────────────────────────────╮
+│ Save the cropped image in the folder designated for this purpose. The path to save the     │
+│ image is: Open Folder 📁                                                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+[?] To continue select an option.: 
+ ❯ ➤ Continue
+   ⏎ Return to the Main Menu
+   Change minimum similarity threshold. The current value is 90.0 %
+   Welcome menu.
+   ⊠ Close.
+
+```
+
+Además, la resolución de la imagen debe ser igual o
 inferior a la resolución del proyecto.
 
-![](Pictures/100000010000021500000123903A6293.png){width="2.989in"
-height="1.6319in"}![](Pictures/10000001000001E40000013746B3BF27.png){width="2.5571in"
-height="1.6429in"}Haciendo Ctrl + Click en los enlaces podemos abrir la
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_session_red.png" width="50%" />
+<img src="https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/main/resource/collector/start_image_panel_green.png" width="50%" />
+
+
+Haciendo Ctrl + Click en los enlaces podemos abrir la
 imagen y la carptea donde colocar el archivo.
 
 ****Imagen de Fin de Sesión:****
