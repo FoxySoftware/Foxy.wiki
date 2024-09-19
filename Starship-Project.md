@@ -13,5 +13,4 @@
 
 ## Module Processor Part 3: Exporting the Telemetry Data.
 [![Alt text](https://raw.githubusercontent.com/FoxySoftware/FoxySoftware.github.io/refs/heads/main/resource/ift4_part3_thumbnail.png
-)](https://www.youtube.com/watch?v=qHOtZqDYW18)
-
+)](https://www.youtube.com/watch?v=NH7Df1JbCRs)
